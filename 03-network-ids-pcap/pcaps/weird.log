@@ -1,0 +1,14 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-12-02-16-14-48
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1796206886.129677	CSy6fT2DvyD19yzed	192.168.56.1	49644	239.255.255.250	1900	bad_UDP_checksum	-	F	zeek	UDP
+1796206925.498981	Chmv0j43vzbxovEFnd	192.168.56.1	48052	192.168.56.102	80	bad_TCP_checksum	-	F	zeek	TCP
+1796206925.499403	Chmv0j43vzbxovEFnd	192.168.56.1	48052	192.168.56.102	80	active_connection_reuse	-	F	zeek	TCP
+1796207008.817378	CM1UNd1DSkoe7BGCci	192.168.56.1	56710	192.168.56.102	80	active_connection_reuse	-	F	zeek	TCP
+1796207031.361956	CSDr1R1E5WM98qByy2	192.168.56.1	58612	192.168.56.102	80	active_connection_reuse	-	F	zeek	TCP
+#close	2026-12-02-16-14-48

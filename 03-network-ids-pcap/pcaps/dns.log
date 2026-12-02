@@ -1,0 +1,13 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-12-02-16-20-19
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected	opcode	opcode_name
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool	count	string
+1796206990.473677	CLUNvQ2jOu2Brm6qwd	192.168.56.1	43749	192.168.56.102	53	udp	60676	-	a1b2c3d4e5f6-exfil-chunk01.lab-c2.local	1	C_INTERNET	1	A	-	-	F	F	T	F	2	-	-	F	0	query
+1796206998.399522	ClAUsr1lw0mM0MDHUc	192.168.56.1	60619	192.168.56.102	53	udp	27318	-	a1b2c3d4e5f6-exfil-chunk01.lab-c2.local	1	C_INTERNET	1	A	-	-	F	F	T	F	2	-	-	F	0	query
+1796207014.283297	CUsKrii9GJFXsXTyj	192.168.56.1	60870	192.168.56.102	53	udp	16051	-	a1b2c3d4e5f6-exfil-chunk01.lab-c2.local	1	C_INTERNET	1	A	-	-	F	F	T	F	2	-	-	F	0	query
+1796207031.380802	CmjT8dvOEzRTHGZN5	192.168.56.1	56525	192.168.56.102	53	udp	54838	-	a1b2c3d4e5f6-exfil-chunk01.lab-c2.local	1	C_INTERNET	1	A	-	-	F	F	T	F	2	-	-	F	0	query
+#close	2026-12-02-16-20-19
