@@ -9,7 +9,7 @@ Perform host-based authentication and web access log hunting, investigate reconn
 1. **SSH Brute-Force Log Hunting (`journald` / `sshd-session`):** Isolated repeated `Invalid user hacker` login failures from `192.168.56.1` across rapid ephemeral ports.
 2. **Web Access Log Hunting (`/var/log/apache2/access.log`):** Identified automated `Nmap Scripting Engine` discovery probes (`/nmaplowercheck...`, `/sdk`, `/HNAP1`, `/evox/about`) and `curl/8.23.0` banner enumeration.
 3. **Apache2 Hardening (`systemctl`):** Updated `/etc/apache2/conf-available/security.conf` with `ServerTokens Prod` and `ServerSignature Off` and restarted `apache2` to strip OS/version details from HTTP response headers.
-4. **Formal SOC Reporting:** Documented full timeline, IOCs, MITRE ATT&CK (`T1595.002`, `T1110.001`), and remediation in [INC-001-Recon-SSH-BruteForce.md](./reports/INC-001-Recon-SSH-BruteForce.md).
+4. **Formal SOC Reporting & Multi-SIEM Queries:** Documented full timeline, IOCs, MITRE ATT&CK (`T1595.002`, `T1110.001`), and remediation in [INC-001-Recon-SSH-BruteForce.md](./reports/INC-001-Recon-SSH-BruteForce.md), plus portable Wazuh DQL / Splunk SPL / Sentinel KQL / Sigma hunting queries in [hunting-queries.md](./hunting-queries.md).
 
 *(Completed across both Linux and Windows Server 2022 + Sysmon telemetry!)*
 
