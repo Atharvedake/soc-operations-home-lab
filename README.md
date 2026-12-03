@@ -30,7 +30,7 @@ This repository documents hands-on Blue Team and SOC lab projects built in an is
 | 01 | [Centralized SIEM Log Pipelines & Alert Correlation](./01-wazuh-siem-lab/README.md) | Wazuh SIEM, Custom Rules (Rule 5710), Active Response, Linux & Windows Agents | ✅ Completed |
 | 02 | [Threat Detection & Authentication Log Analysis](./02-log-analysis-hunting/README.md) | Windows Event ID 4625/4624/4672, Sysmon, Linux `auth.log`, MITRE ATT&CK, SOC Reports | ✅ Completed |
 | 03 | [Network Traffic Analysis & IDS/IPS Threat Hunting](./03-network-ids-pcap/README.md) | Suricata IDS, Wireshark, Zeek, PCAP Analysis, Nmap/SYN Flood Detection | ✅ Completed |
-| 04 | [Incident Response Ticketing & Help Desk Workflow](./04-osticket-ir-workflow/README.md) | Docker, osTicket, NIST IR Framework, SLA & Severity Triage | ⏳ Planned |
+| 04 | [Incident Response Ticketing & Help Desk Workflow](./04-osticket-ir-workflow/README.md) | Docker, osTicket, NIST IR Framework, SLA & Severity Triage | ✅ Completed |
 | 05 | [Active Directory Identity & Access Management Lab](./05-active-directory-iam/README.md) | Windows Server, AD DS, OUs, Security Groups, RBAC | ⏳ Planned |
 
 ---

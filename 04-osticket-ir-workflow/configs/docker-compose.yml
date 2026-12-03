@@ -1,0 +1,55 @@
+services:
+  osticket-app:
+    image: tiredofit/osticket:latest
+    container_name: osticket-app
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - osticket-data:/www/osticket
+      - osticket-logs:/www/logs
+    environment:
+      - TIMEZONE=Asia/Kolkata
+      - CONTAINER_NAME=osticket-app
+      - DB_HOST=osticket-db
+      - DB_PORT=3306
+      - DB_NAME=osticket
+      - DB_USER=osticket
+      - DB_PASS=SocLabDbPass2026!
+      - ADMIN_FIRSTNAME=Atharv
+      - ADMIN_LASTNAME=Edake
+      - ADMIN_EMAIL=admin@soclab.local
+      - ADMIN_USER=ostadmin
+      - ADMIN_PASS=SocLab@2026!
+      - INSTALL_SECRET=SocLabOsTicketSecretKey2026Atharv
+      - INSTALL_EMAIL=soc-alerts@soclab.local
+      - INSTALL_NAME=SOC Incident Response Portal
+    depends_on:
+      - osticket-db
+    networks:
+      - osticket-net
+
+  osticket-db:
+    image: tiredofit/mariadb:10.11
+    container_name: osticket-db
+    restart: unless-stopped
+    volumes:
+      - osticket-db-data:/var/lib/mysql
+    environment:
+      - TIMEZONE=Asia/Kolkata
+      - CONTAINER_NAME=osticket-db
+      - ROOT_PASS=SocLabRootPass2026!
+      - DB_NAME=osticket
+      - DB_USER=osticket
+      - DB_PASS=SocLabDbPass2026!
+    networks:
+      - osticket-net
+
+volumes:
+  osticket-data:
+  osticket-logs:
+  osticket-db-data:
+
+networks:
+  osticket-net:
+    driver: bridge
