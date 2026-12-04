@@ -43,17 +43,19 @@ An isolated, end-to-end virtualized SOC home lab built on **VirtualBox** (`SOC-L
 | 05 | [Active Directory Identity & Access Management Lab](./05-active-directory-iam/README.md) | Windows Server 2022 AD DS (`soclab.local`), OUs, Security Groups, Least-Privilege RBAC, Account Lockout (`4740`) | ✅ Completed |
 | 06 | [Splunk Enterprise Threat Hunting (SPL & Dashboards)](./06-splunk-threat-hunting/README.md) | Splunk Enterprise `10.6.2.5` (Docker), Zeek JSON Ingestion, SPL (`eval`/`coalesce`/`stats`), Custom Dashboard | ✅ Completed |
 | 07 | [Phishing Email Investigation & Python IOC Automation](./07-phishing-email-investigation/README.md) | `.eml` Forensics, SPF/DKIM/DMARC, Python Automation (`analyze_eml.py`), MITRE `T1566`, SOC Report | ✅ Completed |
+| 08 | [Advanced Endpoint & Persistence Detection](./08-endpoint-persistence-detection/README.md) | Encoded PowerShell (`T1059.001`), Scheduled Tasks (`T1053.005`), Registry Run Keys (`T1547.001`), Sysmon + Wazuh | ✅ Completed |
 
 ---
 
 ## Key Deliverables in This Repository
 
-- **Detection Engineering:** Custom Wazuh correlation rules ([local_rules.xml](./01-wazuh-siem-lab/configs/local_rules.xml)) and Suricata signatures ([local.rules](./03-network-ids-pcap/rules/local.rules)).
+- **Detection Engineering:** Custom Wazuh correlation & endpoint persistence rules ([local_rules.xml](./01-wazuh-siem-lab/configs/local_rules.xml), [endpoint_persistence_rules.xml](./08-endpoint-persistence-detection/configs/endpoint_persistence_rules.xml)) and Suricata signatures ([local.rules](./03-network-ids-pcap/rules/local.rules)).
 - **Formal SOC Incident Reports:**
   - [INC-001: SSH Brute-Force & Nmap Reconnaissance](./02-log-analysis-hunting/reports/INC-001-Recon-SSH-BruteForce.md)
   - [INC-002: Windows RDP Brute-Force Followed by Privileged NTLM Logon](./02-log-analysis-hunting/reports/INC-002-Windows-RDP-BruteForce.md)
   - [INC-003: Spear-Phishing & Brand Impersonation Triage](./07-phishing-email-investigation/reports/INC-003-Phishing-Email-Investigation.md)
+  - [INC-004: Endpoint Execution & Persistence Detection (PowerShell, Scheduled Task, Run Key)](./08-endpoint-persistence-detection/reports/INC-004-Endpoint-Persistence-EncodedPS.md)
 - **Security Automation:** Python `.eml` Header, Spoofing & SHA256 IOC Analyzer ([analyze_eml.py](./07-phishing-email-investigation/scripts/analyze_eml.py)).
 - **Multi-SIEM Hunting Cheat Sheet:** Portable queries across Wazuh DQL, Splunk SPL, Microsoft Sentinel KQL, and Sigma ([hunting-queries.md](./02-log-analysis-hunting/hunting-queries.md)).
 - **Network Forensics & Splunk Artifacts:** Live packet capture ([soc-lab.capture.pcap](./03-network-ids-pcap/pcaps/soc-lab.capture.pcap)), Zeek logs (`conn.log`, `http.log`, `dns.log`), and JSON dataset ([zeek-lab-events.json](./06-splunk-threat-hunting/data/zeek-lab-events.json)).
-- **23 Verified Lab Screenshots** across Wazuh, Splunk Enterprise, Sysmon, Wireshark, Zeek, osTicket, Active Directory, and Phishing Forensics.
+- **25 Verified Lab Screenshots** across Wazuh, Splunk Enterprise, Sysmon, Wireshark, Zeek, osTicket, Active Directory, and Phishing Forensics.
