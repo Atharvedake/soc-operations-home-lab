@@ -1,0 +1,44 @@
+Return-Path: <bounce@vps-bulk-mailer.example>
+Delivered-To: priya.finance@soclab-corp.example
+Received: from mail-gw01.soclab-corp.example (mail-gw01.soclab-corp.example [203.0.113.10])
+	by mx-internal.soclab-corp.example with ESMTPS id q9x812Lab001
+	for <priya.finance@soclab-corp.example>; Fri, 04 Dec 2026 12:10:42 +0000 (UTC)
+Received: from unknown (HELO vps-bulk-mailer.example) (198.51.100.42)
+	by mail-gw01.soclab-corp.example with ESMTP; Fri, 04 Dec 2026 12:10:40 +0000 (UTC)
+Authentication-Results: mail-gw01.soclab-corp.example;
+	spf=fail (mail-gw01.soclab-corp.example: domain of alert-noreply@micr0soft-support.example does not designate 198.51.100.42 as permitted sender) smtp.mailfrom=bounce@vps-bulk-mailer.example;
+	dkim=none (message not signed);
+	dmarc=fail (p=REJECT dis=NONE) header.from=micr0soft-support.example
+From: "Microsoft 365 Security" <alert-noreply@micr0soft-support.example>
+Reply-To: "Urgent Account Desk" <drop-box@proton-relay-fake.example>
+To: "Priya Finance" <priya.finance@soclab-corp.example>
+Subject: [ACTION REQUIRED] Unusual Sign-In Activity & Pending Invoice #INV-98412
+Date: Fri, 04 Dec 2026 12:10:38 +0000
+Message-ID: <20261204121038.88421@vps-bulk-mailer.example>
+X-Mailer: PHPMailer 6.5.0 (https://github.com/PHPMailer/PHPMailer)
+X-Originating-IP: [198.51.100.42]
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_9921_SOCLAB"
+
+------=_Part_9921_SOCLAB
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+<body>
+  <p>Dear Priya,</p>
+  <p>We detected an unauthorized sign-in attempt on your Microsoft 365 corporate account from an unrecognized device.</p>
+  <p>Your account will be <b>suspended within 2 hours</b> unless you verify your identity and review the attached overdue invoice.</p>
+  <p>Verify here: <a href="http://login-verify-session.example/o365/auth?user=priya.finance">https://login.microsoftonline.com/common/oauth2/verify</a></p>
+  <p>Regards,<br>Microsoft 365 Account Security Team</p>
+</body>
+</html>
+
+------=_Part_9921_SOCLAB
+Content-Type: text/plain; name="Invoice_Urgent_98412.html"
+Content-Disposition: attachment; filename="Invoice_Urgent_98412.html"
+Content-Transfer-Encoding: base64
+
+PCEtLSBCZW5pZ24gU09DIExhYiBQaGlzaGluZyBBdHRhY2htZW50IFN0dWIgKFNBRkUpIC0tPgo8aHRtbD48Ym9keT48cD5TaW11bGF0ZWQgUGhpc2hpbmcgSHRtbCBTbXVnZ2xpbmcgU3R1YiAtIE5vIE1hbGljaW91cyBQYXlsb2FkPC9wPjwvYm9keT48L2h0bWw+Cg==
+
+------=_Part_9921_SOCLAB--
