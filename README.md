@@ -2,6 +2,7 @@
 
 **Author:** Atharv Edake  
 **Role Focus:** SOC Analyst (Tier 1–2) | Blue Team Operations | Threat Detection & Incident Response  
+**Live Portfolio:** [atharvedake.github.io/Portfolio](https://atharvedake.github.io/Portfolio/)  
 **LinkedIn:** [linkedin.com/in/atharv-edake-1929am](https://www.linkedin.com/in/atharv-edake-1929am)  
 
 ---
